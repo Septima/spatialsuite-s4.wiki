@@ -2,6 +2,8 @@ Septima Search for Spatial Suite (s4) is a search tool. The user can search [sma
 offered by Septima.
 
 S4 will also search local Spatial Suite data as well as themes, workspaces and favorites.  
+
+Readme and Installation: https://github.com/Septima/spatialsuite-s4#readme  
   
 S4 product page: http://www.septima.dk/p_s4/  
 
