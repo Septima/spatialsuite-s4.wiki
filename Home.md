@@ -1,1 +1,1 @@
-Welcome to the spatialsuite-s4 wiki!
+WIKI og FAQ
