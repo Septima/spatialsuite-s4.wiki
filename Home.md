@@ -1,9 +1,11 @@
-Problems:  
-* [Can't index local data](Can't-index-local-data)
-* [Encoding](Encoding)
+Septima Search for Spatial Suite (s4) is a search tool. The user can search [smartAddress](https://smartadresse.dk/), kortforsyningens [GeoSearch] (http://www.kortforsyningen.dk/dokumentation/geonoeglergeosearch) and cvr and plan services
+offered by Septima.
 
-Tips
-* [Custom CSS (Move the Search box)](Custom-CSS-(Move-the-Search-box))
-* [How to use an external database](How-to-use-an-external-database)
-* [Presentations i s4](Presentations-i-s4)
-* [Separate indexes for separate sites](Separate-indexes-for-separate-sites)
+S4 will also search local Spatial Suite data as well as themes, workspaces and favorites.  
+  
+S4 product page: http://www.septima.dk/p_s4/  
+
+See a demo here: http://sps-demo.septima.dk  
+
+Issues: https://github.com/Septima/spatialsuite-s4/issues  
+  
