@@ -7,3 +7,7 @@ Tips
 * [How to use an external database](How-to-use-an-external-database)
 * [Presentations i s4](Presentations-i-s4)
 * [Separate indexes for separate sites](Separate-indexes-for-separate-sites)
+
+Issues
+* [Open issues](../issues?state=open)
+* [Create new issue](../issues/new)
