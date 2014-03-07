@@ -1,5 +1,3 @@
-WIKI og FAQ  
-
 Problems:  
 * [Can't index local data](Can't-index-local-data)
 * [Encoding](Encoding)
