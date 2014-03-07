@@ -1,0 +1,2 @@
+* Please verify that everything is set up according to [Search Spatial Suite data](#local) and that you have [built your index](#build)  
+* If you're indexing a large data set you might want to create a datasource specifically for indexing. Please see [datasources](https://github.com/Septima/spatialsuite-s4/blob/master/README.md#configure-datasources-to-be-searchable)
