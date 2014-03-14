@@ -1,6 +1,4 @@
-Problems:  
-* [Can't index local data](Can't-index-local-data)
-* [Encoding](Encoding)
+### S4 usage  
 
 Tips
 * [Custom CSS (Move the Search box)](Custom-CSS-(Move-the-Search-box))
@@ -9,6 +7,13 @@ Tips
 * [Separate indexes for separate sites](Separate-indexes-for-separate-sites)
 * [How to use the datasource searcher](Datasource-Searcher)
 
+Problems  
+* [Can't index local data](Can't-index-local-data)
+* [Encoding](Encoding)
+
 Issues
 * [Open issues](../issues?state=open)
-* [Create new issue](../issues/new)
+* [Create new issue](../issues/new)  
+
+How to use s4 from javascript
+* [S4 API](S4-API)
