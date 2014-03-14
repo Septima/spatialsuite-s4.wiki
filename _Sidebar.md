@@ -12,8 +12,8 @@ Problems
 * [Encoding](wiki/Encoding)
 
 Issues
-* [Open issues](../issues)
-* [Create new issue](../issues/new)  
+* [Open issues](issues)
+* [Create new issue](issues/new)  
 
 How to use s4 from javascript
 * [S4 API](wiki/S4-API)
