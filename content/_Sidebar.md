@@ -1,4 +1,4 @@
-### S4 usage  
+**S4 usage**  
 
 Tips
 * [Custom CSS (Move the Search box)](Custom-CSS-(Move-the-Search-box))
