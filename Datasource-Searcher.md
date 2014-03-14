@@ -68,4 +68,4 @@ Example of usage of Datasource Searcher:
     </jssrc>
 </tool>
 ```  
-Read about the s4 API (s4Hit, _s4Searchers, _s4OnSelect) [Here](wiki/S4-API)
+Read about the s4 API (s4Hit, _s4Searchers, _s4OnSelect) [Here](S4-API)
