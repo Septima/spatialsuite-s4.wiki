@@ -12,7 +12,7 @@ Problems
 * [Encoding](wiki/Encoding)
 
 Issues
-* [Open issues](../issues?state=open)
+* [Open issues](../issues)
 * [Create new issue](../issues/new)  
 
 How to use s4 from javascript
