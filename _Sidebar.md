@@ -1,7 +1,7 @@
 **S4 usage**  
 
 Tips
-* [Custom CSS (Move the Search box)](/wiki/Custom-CSS-(Move-the-Search-box))
+* [Custom CSS (Move the Search box)](wiki/Custom-CSS-(Move-the-Search-box))
 * [How to use an external database](wiki/How-to-use-an-external-database)
 * [Presentations i s4](wiki/Presentations-i-s4)
 * [Separate indexes for separate sites](wiki/Separate-indexes-for-separate-sites)
