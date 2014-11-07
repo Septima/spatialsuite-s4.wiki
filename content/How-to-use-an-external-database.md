@@ -17,10 +17,12 @@ POSTGRES
 ```  
 3: Restart your site  
 
-1: Create an s4  database
-2: Run the script included in /db/sqlserver/createTables.sql)
-3: Create an s4 user and give this user read/write access to the database (Example script is included in /db/sqlserver/createUser.sql)   
-2: Update cbinfo.xml. Assuming that your database is located at localhost and that username/password is *s4* include the following parameters in cbinfo.xml:  
+SQL SERVER  
+
+1: Create an s4  database  
+2: Run the script included in /db/sqlserver/createTables.sql)  
+3: Create an s4 user and give this user read/write access to the database (Example script is included in /db/sqlserver/createUser.sql)     
+2: Update cbinfo.xml. Assuming that your database is located at localhost and that username/password is *s4* include the following parameters in cbinfo.xml:    
 ```xml	
 <!-- =================================== -->
 <!-- S4 Index parameters                 -->
@@ -31,5 +33,5 @@ POSTGRES
 <param name="module.s4.index.externdb.pwd">s4</param>
 <param name="module.s4.index.externdb.srid">[cbinfo.mapserver.epsg]</param>
 ```  
-3: Restart your site  
+3: Restart your site    
 
