@@ -1,4 +1,7 @@
-Spatial Map versions prior to 2.7 don't include an embedded database. You must create a database in postgres.
+Why use an external database?  
+* Spatial Map versions prior to 2.7 don't include an embedded database. You must create an external database for the s4 index.
+* Your index is too big for the embedded database. An external database will hold indices of any size  
+* You may use either postgres og sql server  
 
 POSTGRES  
 	
