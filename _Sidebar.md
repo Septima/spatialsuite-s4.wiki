@@ -1,5 +1,7 @@
 **S4 usage**  
 
+[Installation](wiki/Installation)
+
 Tips
 * [Custom CSS (Move the Search box)](wiki/Custom-CSS-(Move-the-Search-box))
 * [How to use an external database](wiki/How-to-use-an-external-database)

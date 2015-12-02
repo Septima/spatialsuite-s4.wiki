@@ -1,6 +1,6 @@
 **S4 usage**  
 
-Installation
+[Installation](Installation)
 
 Tips
 * [Custom CSS (Move the Search box)](Custom-CSS-(Move-the-Search-box))
