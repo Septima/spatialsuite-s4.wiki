@@ -1,0 +1,3 @@
+Oversigt over detailview  
+
+Billede
