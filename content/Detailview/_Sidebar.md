@@ -1,3 +1,4 @@
-**S4 usage**  
+**S4 **
+[Home](Home) -> [Detailview](Detailview)  
 
-Detailview sidebar
+[Kom godt i gang](Detailview---kom-godt-i-gang)
