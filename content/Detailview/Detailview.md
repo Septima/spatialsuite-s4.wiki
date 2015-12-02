@@ -1,4 +1,4 @@
-S4's detaljevisning en pop-up, som vises under søgefeltet når et resultat er valgt.  
+S4's detaljevisning er en pop-up, som vises under søgefeltet når et resultat er valgt.  
   
 Detaljevisningen består af et antal [tools](Detailview.-Tools) som inkluderes i profilen.  
   
