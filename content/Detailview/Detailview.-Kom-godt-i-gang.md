@@ -1,7 +1,14 @@
-Du tester således (Alle tools skal inkluderes efter s4-plugin-xxx)
-I din profil brug toolet  s4-details-spatialMapTools-plugin
-<tool module="s4" name="s4-details-spatialMapTools-plugin" /> og ikke s4-buttons-spatialMapTools-plugin
-Allerede nu vil du se, at der kommer detail view når du eksempelvis vælger en adresse
+Kvik-guide til opsætning af detaljevisning (Alle tools skal inkluderes efter s4-plugin-xxx) 
+  
+I din profil brug toolet  s4-details-spatialMapTools-plugin  
+```xml
+<tool module="s4" name="s4-details-spatialMapTools-plugin" />
+```
+ og _ikke_ s4-buttons-spatialMapTools-plugin.  
+ 
+Allerede nu vil du se, at der kommer detail view når du eksempelvis vælger en adresse  
+
+
 Inkludér toolet s4-details-s4index-plugin
 <tool module="s4" name="s4-details-s4index-plugin" />
 Udvid presentation for én af de datasources (f.eks. ds_skole) du indekserer i s4. Medtag flere columns ligesom i de normale presentations. Udfyld label.
