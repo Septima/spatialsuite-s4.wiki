@@ -1,0 +1,1 @@
+Detailview.-s4-details-spatialMapTools-plugin
