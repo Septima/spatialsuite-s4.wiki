@@ -1,4 +1,7 @@
-**S4 **
-[Home](Home) -> [Detailview](Detailview)  
+**S4 **  
 
-[Kom godt i gang](Detailview---kom-godt-i-gang)
+[Home](Home) -> [Detailview](Detailview)  
+  
+[Tools]()
+
+[Kom godt i gang](Detailview.-Kom-godt-i-gang)
