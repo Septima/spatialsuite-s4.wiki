@@ -21,16 +21,17 @@ Læs først [Generel dokumentation af presentations i s4](https://github.com/Septi
   
 For at tilføje felter til detaljevisning skal du tilføje columns med _name_, f.eks.:
 ```xml
-		<column name="leder">
-			<label>'Leder:'</label>
-			<value>leder</value>
-		</column>
-		<column name="adresse">
-			<label>'Adresse:'</label>
-			<value>adresse</value>
-		</column>
+<column name="1">
+	<label>'Leder:'</label>
+	<value>leder</value>
+</column>
+<column name="a">
+	<label>'Adresse:'</label>
+	<value>adresse</value>
+</column>
 ```  
-Det er ligegyldt hvad der står i_name_. Det er label og value, der anvendes. Ovenstående columns giver følgende resultat:  
+Det er ligegyldt hvad der står i _name_. Det er label og value, der anvendes. Ovenstående columns giver følgende resultat:  
+  
 ![](https://raw.githubusercontent.com/Septima/spatialsuite-s4/master/images/wiki/indexDetails.png)
   
 
