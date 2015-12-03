@@ -14,8 +14,8 @@ Tips
 * [Separate indexes for separate sites](Separate-indexes-for-separate-sites)
 
 Help  
-* [Open issues](issues)
-* [Create new issue](issues/new)  
+* [Open issues](https://github.com/Septima/spatialsuite-s4/issues)
+* [Create new issue](https://github.com/Septima/spatialsuite-s4/issues/new)  
 * [Can't index local data](Can't-index-local-data)
 * [Encoding](wiki/Encoding)
 
