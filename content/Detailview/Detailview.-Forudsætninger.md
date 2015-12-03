@@ -1,8 +1,9 @@
-Version 2.4.0 af s4 er en forudsætning for detaljevisning  
+Version 2.4.1+ af s4 er en forudsætning for detaljevisning  
+  
+[Download seneste version](https://github.com/Septima/spatialsuite-s4/tree/master#download-s4-module).  
   
 * Følg [installationsvejledningen](https://github.com/Septima/spatialsuite-s4#readme) eller
 * Brug følgende kvik-guide, hvis du allerede har s4 installeret
-  * [Direkte link](https://github.com/Septima/spatialsuite-s4/archive/master.zip) til download af seneste version 
   * Udpak og overskriv eksisterende modul
   * Udskift WEB-INF/lib/custom-dk.septima.spatialsuite.index-xxx.jar med s4/lib/custom-dk.septima.spatialsuite.index-yyy.jar
     * Husk at stoppe/starte Tomcat
