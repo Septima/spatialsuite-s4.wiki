@@ -21,4 +21,6 @@ Disse tools udgør detaljevisning (Alle tools skal inkluderes efter s4-plugin-xxx
 
  Viser nærmeste objekter fra s4's index. Viser f.eks de tre nærmeste skoler til en valgt adresse.  
  
-* [s4-details-info-plugin](Detailview.-s4-details-info-plugin)
+* [s4-details-info-plugin](Detailview.-s4-details-info-plugin)  
+
+ Kombinerer _Hvad gælder for_ og _Nærmeste_ i een liste.

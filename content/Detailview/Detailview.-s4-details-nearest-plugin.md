@@ -2,7 +2,7 @@ Dette tool viser nærmeste objekter fra s4's index.
 * Viser f.eks de tre nærmeste skoler til en valgt adresse.  
 
 I din profil inkludér toolet _s4-details-nearest-plugin_
-OBS: Dette tool er kun forudsætter at du bruger postgis eller sql server. [Læs mere](How-to-use-an-external-database)  
+OBS: Dette tool forudsætter at du bruger postgis eller sql server. [Læs mere](How-to-use-an-external-database)  
 ```xml
 <tool module="s4" name="s4-details-nearest-plugin" />
 ```
