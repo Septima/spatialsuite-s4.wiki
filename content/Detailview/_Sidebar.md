@@ -1,6 +1,6 @@
 **S4**  
 
-[Home](Home) -> [Detailview](Detailview)  
+[Home](Home) -> Detailview  
   
 * [Forudsætninger](Detailview.-Forudsætninger)
 * [Kom godt i gang](Detailview.-Kom-godt-i-gang)
