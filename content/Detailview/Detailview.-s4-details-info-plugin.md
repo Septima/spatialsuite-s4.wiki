@@ -1,7 +1,8 @@
 Dette tool kombinerer _Hvad gælder for_ og _Nærmeste_ i een liste  
 
-I din profil inkludér toolet _s4-details-info-plugin_
 OBS: Dette tool forudsætter at du bruger postgis eller sql server. [Læs mere](How-to-use-an-external-database)  
+
+I din profil inkludér toolet _s4-details-info-plugin_.  
 ```xml
 <tool module="s4" name="s4-details-info-plugin" />
 ```
@@ -34,7 +35,7 @@ Som standard vises der kun _Info_ for adresser:
 			}
 ``` 
 
-Hvis du for eksempel også gerne vil vise info virksomheder så ret toolet til:
+Hvis du for eksempel også gerne vil vise info for virksomheder så ret toolet til:
 
 ```javascript  
 			//Customize HERE (When to search)
