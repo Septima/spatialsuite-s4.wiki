@@ -1,5 +1,16 @@
 Kvik-guide til opsætning af detaljevisning (Alle tools skal inkluderes efter s4-plugin-xxx) 
   
+Den helt korte version:  
+Din profil skal se sådan ud
+```xml
+<tool dir="custom" name="s4-plugin-nnn-all" [panel="xxx"]/>
+<tool module="s4" name="s4-details-spatialMapTools-plugin" />
+<tool module="s4" name="s4-details-s4index-plugin" />
+<tool module="s4" name="s4-details-themesForIndex-plugin" />
+<tool module="s4" name="s4-details-spatialquery-plugin" />
+```
+  
+Læs her om de forskellige tools og hvordan du konfigurerer de:  
 ##### 1: I din profil brug toolet _s4-details-spatialMapTools-plugin_  
 ```xml
 <tool module="s4" name="s4-details-spatialMapTools-plugin" />
