@@ -45,7 +45,7 @@ The Datasource Searcher accepts the following options:
 
 Example of usage of Datasource Searcher:  
 ```xml	
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?> 
 <tool type="plugin">
     <requires>
 	    [if: ModuleDefined("s4") ] // Don't do anything if s4 is not installed
