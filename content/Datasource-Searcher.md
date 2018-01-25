@@ -55,9 +55,9 @@ Example of usage of Datasource Searcher:
     <src/>
     <jssrc><![CDATA[
 	    [if: ModuleDefined("s4") ]
-			var _s4Searchers = _s4Searchers || [];
-			var options = {
-				datasource: "ds_park_monumenter",    // Obligatorisk
+            var _s4Searchers = _s4Searchers || [];
+            var options = {
+                datasource: "ds_park_monumenter",    // Obligatorisk
                 onSelect: s4Hit,                     // valgfri. Angiv egen funktion eller brug den indbyggede (s4Hit(result))
                 source: "Monumenter",    // Obligatorisk
                 type: "Monumenter",    // Obligatorisk
